@@ -4,20 +4,20 @@ services:
         autoconfigure: true
         public: false
 
-    InSquare\PimcorePostBundle\:
+    InSquare\OpendxpPostBundle\:
         resource: '../../'
         exclude:
             - '../../DependencyInjection/'
             - '../../Resources/'
             - '../../Installer.php'
             - '../../Service/PostSettings.php'
-            - '../../InSquarePimcorePostBundle.php'
+            - '../../InSquareOpendxpPostBundle.php'
 
-    InSquare\PimcorePostBundle\Installer:
+    InSquare\OpendxpPostBundle\Installer:
         public: true
         arguments:
-            $bundle: "@=service('kernel').getBundle('InSquarePimcorePostBundle')"
+            $bundle: "@=service('kernel').getBundle('InSquareOpendxpPostBundle')"
 
-    InSquare\PimcorePostBundle\Service\PostSettings:
+    InSquare\OpendxpPostBundle\Service\PostSettings:
         arguments:
-            $config: '%in_square_pimcore_post%'
+            $config: '%in_square_opendxp_post%'

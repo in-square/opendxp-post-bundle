@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace InSquare\PimcorePostBundle\Command;
+namespace InSquare\OpendxpPostBundle\Command;
 
-use InSquare\PimcorePostBundle\Archive\ArchiveChangeTracker;
-use InSquare\PimcorePostBundle\Archive\ArchiveRebuilder;
-use InSquare\PimcorePostBundle\Service\PostSettings;
+use InSquare\OpendxpPostBundle\Archive\ArchiveChangeTracker;
+use InSquare\OpendxpPostBundle\Archive\ArchiveRebuilder;
+use InSquare\OpendxpPostBundle\Service\PostSettings;
 use Symfony\Component\Console\Attribute\AsCommand;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputInterface;

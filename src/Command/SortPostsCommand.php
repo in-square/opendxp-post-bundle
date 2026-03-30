@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace InSquare\PimcorePostBundle\Command;
+namespace InSquare\OpendxpPostBundle\Command;
 
-use InSquare\PimcorePostBundle\Service\PostFolderOrganizer;
-use InSquare\PimcorePostBundle\Service\PostSettings;
-use Pimcore\Model\DataObject\Post;
-use Pimcore\Model\DataObject\Post\Listing as PostListing;
+use InSquare\OpendxpPostBundle\Service\PostFolderOrganizer;
+use InSquare\OpendxpPostBundle\Service\PostSettings;
+use OpenDxp\Model\DataObject\Post;
+use OpenDxp\Model\DataObject\Post\Listing as PostListing;
 use Symfony\Component\Console\Attribute\AsCommand;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputInterface;

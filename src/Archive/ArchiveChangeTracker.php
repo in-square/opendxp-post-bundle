@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace InSquare\PimcorePostBundle\Archive;
+namespace InSquare\OpendxpPostBundle\Archive;
 
 use Psr\Cache\CacheItemPoolInterface;
 

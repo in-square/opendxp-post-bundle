@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace InSquare\PimcorePostBundle;
+namespace InSquare\OpendxpPostBundle;
 
 use Doctrine\DBAL\Connection;
-use Pimcore\Extension\Bundle\Installer\SettingsStoreAwareInstaller;
-use Pimcore\Model\DataObject\ClassDefinition;
-use Pimcore\Model\DataObject\ClassDefinition\Data;
-use Pimcore\Model\DataObject\ClassDefinition\Layout\Panel;
+use OpenDxp\Extension\Bundle\Installer\SettingsStoreAwareInstaller;
+use OpenDxp\Model\DataObject\ClassDefinition;
+use OpenDxp\Model\DataObject\ClassDefinition\Data;
+use OpenDxp\Model\DataObject\ClassDefinition\Layout\Panel;
 use Symfony\Component\HttpKernel\Bundle\BundleInterface;
 
 final class Installer extends SettingsStoreAwareInstaller

@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace InSquare\PimcorePostBundle\EventSubscriber;
+namespace InSquare\OpendxpPostBundle\EventSubscriber;
 
-use InSquare\PimcorePostBundle\Archive\ArchiveChangeTracker;
-use Pimcore\Event\DataObjectEvents;
-use Pimcore\Event\Model\DataObjectEvent;
-use Pimcore\Model\DataObject\Post;
+use InSquare\OpendxpPostBundle\Archive\ArchiveChangeTracker;
+use OpenDxp\Event\DataObjectEvents;
+use OpenDxp\Event\Model\DataObjectEvent;
+use OpenDxp\Model\DataObject\Post;
 use Symfony\Component\EventDispatcher\EventSubscriberInterface;
 
 final class PostArchiveChangeSubscriber implements EventSubscriberInterface

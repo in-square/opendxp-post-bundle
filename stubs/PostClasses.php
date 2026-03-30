@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Pimcore\Model\DataObject;
+namespace OpenDxp\Model\DataObject;
 
 use DateTimeInterface;
 
@@ -32,8 +32,8 @@ class PostTag extends Concrete
 {
 }
 
-namespace Pimcore\Model\DataObject\Post;
+namespace OpenDxp\Model\DataObject\Post;
 
-class Listing extends \Pimcore\Model\DataObject\Listing\Concrete
+class Listing extends \OpenDxp\Model\DataObject\Listing\Concrete
 {
 }

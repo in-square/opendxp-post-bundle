@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace InSquare\PimcorePostBundle\Tests\Service;
+namespace InSquare\OpendxpPostBundle\Tests\Service;
 
-use InSquare\PimcorePostBundle\Service\PostFolderOrganizer;
-use InSquare\PimcorePostBundle\Service\PostSettings;
+use InSquare\OpendxpPostBundle\Service\PostFolderOrganizer;
+use InSquare\OpendxpPostBundle\Service\PostSettings;
 use PHPUnit\Framework\TestCase;
-use Pimcore\Model\DataObject\Post;
-use Pimcore\Model\Element\DuplicateFullPathException;
+use OpenDxp\Model\DataObject\Post;
+use OpenDxp\Model\Element\DuplicateFullPathException;
 
 final class PostFolderOrganizerTest extends TestCase
 {

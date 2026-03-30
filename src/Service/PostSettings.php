@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace InSquare\PimcorePostBundle\Service;
+namespace InSquare\OpendxpPostBundle\Service;
 
 final class PostSettings
 {

@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace InSquare\PimcorePostBundle\Archive;
+namespace InSquare\OpendxpPostBundle\Archive;
 
 use Doctrine\DBAL\Connection;
 use Doctrine\DBAL\ParameterType;
-use Pimcore\Model\DataObject\PostCategory;
-use Pimcore\Model\DataObject\PostTag;
+use OpenDxp\Model\DataObject\PostCategory;
+use OpenDxp\Model\DataObject\PostTag;
 
 final class ArchiveBuilder implements ArchiveBuilderInterface
 {

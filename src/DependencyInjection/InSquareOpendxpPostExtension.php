@@ -2,18 +2,18 @@
 
 declare(strict_types=1);
 
-namespace InSquare\PimcorePostBundle\DependencyInjection;
+namespace InSquare\OpendxpPostBundle\DependencyInjection;
 
 use Symfony\Component\Config\FileLocator;
 use Symfony\Component\DependencyInjection\ContainerBuilder;
 use Symfony\Component\DependencyInjection\Extension\Extension;
 use Symfony\Component\DependencyInjection\Loader\YamlFileLoader;
 
-final class InSquarePimcorePostExtension extends Extension
+final class InSquareOpendxpPostExtension extends Extension
 {
     public function getAlias(): string
     {
-        return 'in_square_pimcore_post';
+        return 'in_square_opendxp_post';
     }
 
     public function load(array $configs, ContainerBuilder $container): void
@@ -35,7 +35,7 @@ final class InSquarePimcorePostExtension extends Extension
      */
     private function registerParameters(ContainerBuilder $container, array $config): void
     {
-        $prefix = 'in_square_pimcore_post';
+        $prefix = 'in_square_opendxp_post';
 
         $container->setParameter($prefix, $config);
 

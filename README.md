@@ -1,4 +1,4 @@
-# Pimcore Post Bundle
+# OpenDXP Post Bundle
 
 Bundle provides basic blog data objects (Post, PostCategory, PostTag), archive tables for monthly counts, and tools for organizing posts by date.
 
@@ -11,21 +11,21 @@ Bundle provides basic blog data objects (Post, PostCategory, PostTag), archive t
 ## Requirements
 - PHP 8.3
 - Symfony 6.4
-- Pimcore 11
+- OpenDXP 11
 
 ## Installation
-Install the bundle via Composer and run the Pimcore installer:
+Install the bundle via Composer and run the OpenDXP installer:
 
 ```bash
-composer require in-square/pimcore-post-bundle
-php bin/console pimcore:bundle:install InSquarePimcorePostBundle
+composer require in-square/opendxp-post-bundle
+php bin/console opendxp:bundle:install InSquareOpendxpPostBundle
 ```
 
 ## Configuration
-Create `config/packages/in_square_pimcore_post.yaml` in the Pimcore project:
+Create `config/packages/in_square_opendxp_post.yaml` in the OpenDXP project:
 
 ```yaml
-in_square_pimcore_post:
+in_square_opendxp_post:
     post_root_folder: '/posts'
     sorting:
         enabled: true
@@ -38,7 +38,7 @@ in_square_pimcore_post:
 Event subscriber stores `last_posts_change` in cache. Run rebuild command via CRON:
 
 ```bash
-* * * * * /usr/bin/php /path/to/pimcore/bin/console insquare:post-archive:rebuild
+* * * * * /usr/bin/php /path/to/opendxp/bin/console insquare:post-archive:rebuild
 ```
 
 Command supports `--force` and `--idle-minutes`:

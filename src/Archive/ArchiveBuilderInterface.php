@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace InSquare\PimcorePostBundle\Archive;
+namespace InSquare\OpendxpPostBundle\Archive;
 
-use Pimcore\Model\DataObject\PostCategory;
-use Pimcore\Model\DataObject\PostTag;
+use OpenDxp\Model\DataObject\PostCategory;
+use OpenDxp\Model\DataObject\PostTag;
 
 interface ArchiveBuilderInterface
 {

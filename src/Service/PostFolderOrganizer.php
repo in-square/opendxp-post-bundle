@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace InSquare\PimcorePostBundle\Service;
+namespace InSquare\OpendxpPostBundle\Service;
 
-use Pimcore\Model\DataObject\Post;
-use Pimcore\Model\DataObject\PostCategory;
-use Pimcore\Model\DataObject\Service as DataObjectService;
-use Pimcore\Model\Element\Service as ElementService;
-use Pimcore\Model\Element\DuplicateFullPathException;
+use OpenDxp\Model\DataObject\Post;
+use OpenDxp\Model\DataObject\PostCategory;
+use OpenDxp\Model\DataObject\Service as DataObjectService;
+use OpenDxp\Model\Element\Service as ElementService;
+use OpenDxp\Model\Element\DuplicateFullPathException;
 
 final class PostFolderOrganizer
 {

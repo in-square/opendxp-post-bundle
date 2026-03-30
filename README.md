@@ -10,8 +10,8 @@ Bundle provides basic blog data objects (Post, PostCategory, PostTag), archive t
 
 ## Requirements
 - PHP 8.3
-- Symfony 6.4
-- OpenDXP 11
+- Symfony 7.4
+- OpenDXP 1.0
 
 ## Installation
 Install the bundle via Composer and run the OpenDXP installer:
